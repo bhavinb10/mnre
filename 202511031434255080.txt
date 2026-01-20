@@ -1,0 +1,3510 @@
+﻿Standard Operating Procedure  
+
+for  
+
+Approved List of Manufacturers and Models for 
+Wind Turbines (ALMM-Wind)  
+
+and   
+
+Approved List of Manufacturers and Models for 
+Wind Turbine Components (ALMM-WTC)  
+
+   
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+
+
+Table of Contents 
+
+1.0 Introduction ............................................................................................................ 1 
+
+2.0 Scope........................................................................................................................ 1 
+
+3.0 Pre-Application Requirements by the Applicant .......................................... 2 
+
+4.0 The ALMM-Wind and ALMM-WTC Enlistment Process: ............................. 2 
+
+5.0 Application Submission ...................................................................................... 6 
+
+6.0 Document Scrutiny ............................................................................................... 6 
+
+7.0 Types of ALMM-Wind Applications: New Enlistment and Variants ........ 7 
+
+8.0 Types of applications for ALMM (Wind).......................................................... 9 
+
+8.1 Application for New Enlistment of Wind Turbine Model and 
+Manufacturer ................................................................................................................... 9 
+
+8.2 Application for Enlistment of a New Wind Turbine Model by a 
+Manufacturer Already on the ALMM-Wind List ................................................... 10 
+
+8.3 Application for Updation of a Wind Turbine Model ............................... 11 
+
+8.4 Application for updation of revised documents including ISO 
+certificate (Other than type certificate documents)............................................ 12 
+
+9.0 Types of Applications for ALMM-WTC ................................................................ 13 
+
+9.1 Verification of Documents and Non-Conformities ....................................... 13 
+
+10.0    ALMM-WTC Inspection of a Manufacturing/Assembly Facility .............. 13 
+
+11.0    Report Submission and Review ...................................................................... 15 
+
+12.0    References ............................................................................................................ 16 
+
+Annexure-1- List of documents submitted with application for inclusion of 
+new wind turbine models and manufactures for ALMM (Wind) ......................... 17 
+
+Annexure-2 List of documents submitted with application and Declaration for 
+inclusion of wind turbine component models and manufactures for ALMM 
+(WTC) .................................................................................................................................. 19 
+
+Annexure-3 Format of Inspection Reports ............................................................... 21 
+
+Appendix-I ......................................................................................................................... 41 
+
+Appendix-II ........................................................................................................................ 45 
+
+Appendix -III ...................................................................................................................... 47 
+
+Appendix-IV....................................................................................................................... 49 
+
+ 
+
+ 
+
+
+
+SOP for ALMM-Wind and ALMM-WTC 
+
+1.0 Introduction 
+ 
+
+The Approved List of Models & Manufacturers for Wind (ALMM-Wind) is a list of 
+
+type and quality certified wind turbine models that are eligible for installation in 
+
+the country. This list is issued to facilitate State Nodal Agencies (SNAs), 
+
+investors, lenders, and developers. The ALMM-Wind is based on type testing, 
+
+type certification and quality assurance of wind turbines, as per the Guidelines for 
+
+Development of Onshore Wind Power Projects issued by this Ministry on October 
+
+22, 2016 and Procedure to apply for inclusion of a Wind Turbine Model in the 
+
+Revised List of Models and Manufacturers of Wind Turbines (RLMM) dated 1st 
+
+November, 2018 along with subsequent amendments. 
+
+ 
+
+As per the amendment to 'Procedure for inclusion/ updating Wind Turbine Model 
+
+in the Revised List of Models and Manufacturers of Wind Turbines (RLMM)' 
+
+dated July 31, 2025, the RLMM is renamed as Approved List of Models and 
+
+Manufacturers (Wind) i.e. ALMM (Wind) and the Type Certificate of a wind 
+
+turbine model must mandatorily include the vendors and sources for blade, 
+
+tower, generator, gearbox, and special bearings (Main, Pitch, and Yaw Bearing). 
+
+Further, this amendment mandates data control and research centre within India 
+
+to address the cyber security issues. A separate list named Approved List of 
+
+Models & Manufacturers for Wind Turbine Components (ALMM-WTC), will be 
+
+issued for these components after a comprehensive inspection of the 
+
+manufacturing facilities of the component suppliers. This inspection will verify the 
+
+manufacturing Infrastructure, Capacities, capabilities and quality assurance 
+
+processes to ensure they meet the standards required for inclusion in the ALMM-
+
+WTC list. 
+
+2.0 Scope 
+ 
+This Standard Operating Procedure (SOP) governs the process for all entities 
+
+applying for enlistment in either the ALMM-Wind or ALMM-WTC. 
+
+ 
+
+The Type Certificate of a wind turbine model, issued by an accredited Type 
+
+Certification Body (CB), serves as the foundational scientific and technical 
+
+1 
+ 
+
+
+
+documentation for a wind turbine's eligibility for enlistment in the ALMM-Wind. 
+
+This Type Certificate must explicitly include an approved and the associated list 
+
+of major components, including the blade, tower, generator, gearbox, and special 
+
+bearings (Main, Pitch, and Yaw Bearing).  
+
+Enlistment of components in the ALMM-WTC list is dependent upon inclusion in 
+
+an approved wind turbine Type Certificate & RLMM-Wind, submission of a valid, 
+
+independent component certificate and subsequent inspection by a designated 
+
+team.  This ensures a direct and verifiable link between the component and its 
+
+certified performance within a specific wind turbine model.  
+
+3.0 Pre-Application Requirements by the Applicant 
+  
+
+• Type Certification: The applicant must possess a Full Type Certificate or 
+
+a Provisional Type Certificate without any safety related outstanding 
+
+issues for the wind turbine model and all associated documents.   
+
+• ISO Certification: The applicant must demonstrate compliance with 
+
+relevant ISO standards. 
+
+• Technical Documentation: The applicant is required to submit all 
+
+relevant technical documents that have been issued by the accredited 
+
+Type Certification Body. 
+
+ 
+4.0 The ALMM-Wind and ALMM-WTC Enlistment Process: 
+
+This section outlines the complete process flow, from initial application to final 
+
+enlistment, for both wind turbine models (ALMM-Wind) and major components 
+
+(ALMM-WTC). This multi-stage procedure is designed to ensure technical 
+
+compliance and quality assurance to safeguard interest of various stakeholders 
+
+including consumers, Grid operators, Funding agencies, State & Central Govt. 
+
+Agencies etc. 
+
+4.1 The ALMM-Wind Enlistment Process 
+
+The process for a wind turbine model to be listed in ALMM-Wind will be initiated with 
+
+receipt of a complete application from a manufacturer, which includes the valid Type 
+
+Certificate issued by Accredited Type Certification Body, Conformity Statements, 
+
+Final Evaluation Report and Certified Power Curve, and ISO Certificates. The 
+
+2 
+ 
+
+
+
+ALMM-Wind Committee will conduct a thorough scrutiny of these documents against 
+
+the requirement of Applicable guidelines and Standards.  
+
+• Committee Decision: Based on the document scrutiny, the committee will 
+
+make a recommendation for; 
+
+o Listing: If the application is compliant in all respect.    
+
+o Submission of additional documents/clarification: If, the minor 
+
+noncompliance can be closed by the applicant within a weeks’ time.  
+
+o Rejection: If the application is incomplete or non-compliant having 
+
+major deficiency or compliance requirements.  
+
+ 
+ 
+
+ 
+Receipt of Application at 
+
+ MNRE 
+
+ 
+
+ 
+
+ Scrutiny of documents  
+
+ 
+ 
+
+ 
+No Yes 
+
+ Decision of 
+the ALMM  
+
+Rejection of the 
+ (Wind) 
+
+application Committee Listing in ALMM (Wind) 
+
+  
+
+ If required Inputs from 
+ALMM (Wind) for 
+
+approved 
+ Inspection of Manufacturing Facility 
+
+components list 
+by Technical Team 
+
+ 
+
+ Inspection Report  
+
+3 
+ 
+
+
+
+A wind turbine model's enlistment in ALMM-Wind is valid in conjunction with its 
+
+approved list of components in ALMM-WTC, except for projects that qualify for 
+
+exemption under the OM No. 233/1/2018- Wind dated 31st July 2025, Para 2(a), 2(b) 
+
+and 2(c)(i). 
+
+The approved component list from the Type Certificate of the listed wind turbine 
+
+model will serve as the official input to the ALMM-WTC process. 
+
+4.2 The ALMM-WTC Enlistment Process 
+
+This process governs the enlistment of major wind turbine components, including 
+
+blades, special bearings (main, pitch and yaw bearing), gearboxes, generators, and 
+
+towers, into the ALMM-WTC (List 2). The objective is to verify that the manufacturing 
+
+and assembly facilities of these components to meet the required standards. 
+
+• Application & Document Scrutiny: The process begins with the receipt of 
+
+an application, which includes Wind Turbine Type Certificate, Component 
+
+Certificate, ISO Certificate and documentation (as per annex-2), at MNRE 
+
+with a copy to NIWE. The ALMM-WTC Committee will scrutinize the 
+
+documents and review the inputs received from the approved component list 
+
+of ALMM-Wind. 
+
+• Preliminary Decision of the Committee: Based on the document scrutiny, 
+
+the committee will make a recommendation for; 
+
+o Factory Inspection: If the application is compliant from documentation 
+
+angle.    
+
+o Submission of additional documents/clarification: If, the minor 
+
+noncompliance can be closed by the applicant within a weeks’ time.  
+
+o Rejection: If the application is incomplete or non-compliant having 
+
+major deficiency or compliance requirements.  
+
+• Inspection: A physical inspection is a critical regulatory verification step. It is 
+
+conducted by a Technical Team (Inspection Team) constituted by MNRE in 
+
+addition to the manufacturing evaluation performed by the accredited Type 
+
+Certification Body (CB). The inspection team verify that the manufacturing 
+
+facility consistently adheres to the certified processes and quality controls. 
+
+4 
+ 
+
+
+
+The inspection shall be carried out as per the requirements of ISO/IEC 17020 
+
+& relevant standards. In addition, the inspection team may record the key 
+
+value addition steps, as deemed appropriate, that are being carried out by the 
+
+manufacturer.  
+
+• Final Review & Listing: Following a successful inspection, the Technical 
+
+Team submits a detailed report. The ALMM-WTC Committee will review this 
+
+report provide recommendation for listing of the component's manufacturer 
+
+and model in the ALMM-WTC. 
+
+ 
+
+ Inputs from ALMM 
+ (Wind) for approved 
+
+Receipt of Application at MNRE  
+ components list 
+
+ 
+
+ 
+
+ 
+
+ Scrutiny of documents  
+
+ Scrutiny of documents  
+
+  
+
+No 
+ 
+
+Preliminary 
+Reject ion of the Decision of the 
+applic ation ALMM (WTC) 
+
+Committee 
+ 
+
+ 
+Recommended for Inspection 
+
+ Yes 
+
+ Inspection of Manufacturing Facility by 
+
+ Technical Team 
+
+ 
+
+ Inspection Report    
+
+ 
+No Yes 
+
+ 
+Decision of the 
+
+ Listing in ALMM (WTC)  
+Rejection of ALMM (WTC) 
+the application Committee  
+
+5 
+ 
+
+ 
+
+
+
+A component of any wind turbine model (i.e., blade, special bearings (Main, Pitch, 
+
+and Yaw Bearing), gearbox, generator, and tower) shall be authorized for installation 
+
+in the country only after its manufacturer and model have been formally listed in 
+
+ALMM-WTC, except for projects that qualify for exemption under the OM No. 
+
+233/1/2018- Wind dated 31st July 2025, Para 2(a), 2(b) and 2(c)(i). 
+
+To facilitate all stakeholders, the MNRE will publish and regularly update the 
+
+approved list of components for all models listed in ALMM-Wind. The list will be 
+
+updated on MNRE website. The inspection team may also carry out surveillance 
+
+inspection post enlistment of the component in the ALMM-WTC. 
+
+5.0 Application Submission 
+
+The formal process for enlistment in the ALMM-WTC list is initiated by the applicant's 
+
+submission of an application to Ministry of New & Renewable Energy (MNRE). 
+
+MNRE may also develop a portal for such applications. This submission must be 
+
+completed in its entirety and include all required technical and administrative 
+
+documents as specified in the application checklist. A non-refundable application fee, 
+
+as detailed in the Section 10.0, is also required at the time of submission. The 
+
+successful submission and payment mark the official commencement of the review 
+
+process. 
+
+6.0 Document Scrutiny 
+ 
+
+The ALMM-WTC Committee, a dedicated body appointed by the MNRE, will conduct 
+
+a comprehensive review of all submitted application and documents to verify their 
+
+completeness and compliance with the specified requirements. This scrutiny serves 
+
+as the basis for a preliminary decision on the application. 
+
+During this stage, the committee will perform the following actions: 
+
+1. Verification of Prerequisites: The committee will first verify that a valid Type 
+
+Certificate for the wind turbine model, issued by an accredited Type 
+
+Certification Body (CB), has been submitted. This Type Certificate is a 
+
+mandatory prerequisite for any component to be considered for listing. 
+
+2. Compliance Check: A detailed technical and administrative check will be 
+
+performed to ensure all documents, including the Type Certificate, ISO 
+
+6 
+ 
+
+
+
+certifications, and other technical data, are complete and align with the 
+
+technical specifications and standards outlined in this SOP. 
+
+3. Preliminary Decision: Based on the outcome of the document scrutiny, the 
+
+ALMM-WTC Committee will make a preliminary decision. If all documents are 
+
+complete and compliant, the committee will recommend for a physical 
+
+inspection of the manufacturing facility. An inspection team will be formally 
+
+constituted to conduct the on-site verification. 
+
+The application will then proceed to the next stage of the process as per the 
+
+committee's decision. 
+
+7.0 Types of ALMM-Wind Applications: New Enlistment and Variants 
+ 
+The ALMM framework distinguishes between a "New Model" and a "Variant" to 
+
+ensure the list reflects substantive technological differences and to prevent the 
+
+unnecessary proliferation of entries based on minor design modifications. 
+
+7.1 New Enlistment: Definition of a New Wind Turbine Model 
+
+ 
+
+A New Wind Turbine Model is defined as a specific turbine design that requires its 
+
+own distinct enlistment in the ALMM-Wind list. A single wind turbine model may, 
+
+however, be certified under the same Type Certificate (TC) even with alternate 
+
+components and configurations. These permissible variations include changes to 
+
+hub height, wind class, tower type, power converter type, output voltage, cut-in and 
+
+cut-out wind speeds, survival wind speed, ambient temperature range, power de-
+
+rating, noise emission levels, and grid compliance settings. 
+
+Notwithstanding these acceptable variations, a wind turbine model shall not be 
+
+considered for registration as a new model in the ALMM-Wind list if it meets the 
+
+following criteria: 
+
+• Rotor Diameter and Rated Power: It exhibits a rotor diameter variation of 
+
+less than 2% and/ or a rated power variation of less than 10% when 
+
+compared to an already-listed wind turbine model under the same 
+
+manufacturer or designer, within a similar range of rotor diameter and rated 
+
+power. 
+
+7 
+ 
+
+
+
+However, a wind turbine model may be considered for registration as a new model if 
+
+it incorporates a distinctly different design architecture. This includes, but is not 
+
+limited to, a significant change in: 
+
+• Aerodynamic Design: A significant change in the blade's aerodynamic 
+
+profile, material composition, or structural design that substantially alters the 
+
+power curve, noise emissions, or certified load conditions. 
+
+• Generator Technology: e.g., Direct-Drive Permanent Magnet Synchronous 
+
+Generator (PMSG) versus Doubly-Fed Induction Generator (DFIG). 
+
+• Control Strategy: e.g., Pitch-controlled versus Stall-controlled systems. 
+
+• Drive Train Configuration: e.g., Geared versus Direct-Drive systems. 
+
+• Design Lifetime on account of design change in the components: e.g., a 
+
+change from a 20-year to a 25-year design lifetime. 
+
+This determination must be supported by complete and independent design 
+
+documentation as validated by an accredited Type Certification Body. 
+
+New Wind Turbine Model will be given exemption for meeting the requirements 
+
+related to sourcing of major components, including the blade, tower, generator, 
+
+gearbox, and special bearings (Main, Pitch, and Yaw Bearing) from the ALMM 
+
+(WTC) list, limited to 800 MW within a maximum period of two years from the date of 
+
+enlistment in ALMM (Wind) list. Further, the models of major wind turbine 
+
+components, including the blade, tower, generator, gearbox, and special bearings 
+
+(Main, Pitch, and Yaw Bearing) already given exemption for a particular new wind 
+
+turbine model will not be considered for re-exemption in a separate new wind turbine 
+
+model enlisted/to be enlisted by the same manufacturer.  
+
+ 
+
+7.2 Variants (Updation of Existing Wind Turbine Models) 
+
+ 
+
+A Variant is defined as any modification to an existing, enlisted wind turbine model 
+
+that does not meet the stringent criteria for a "New Model" as defined in Section 7.1. 
+
+8 
+ 
+
+
+
+Notwithstanding the issuance of a new Type Certificate for a minor change, any 
+
+modification that falls below the following thresholds will be mandatorily classified as 
+
+an updation of an existing model: 
+
+• Rated Power and Rotor Diameter: A rated power variation of less than 10% 
+
+and/ or a rotor diameter variation of less than 2% when compared to an 
+
+already-listed wind turbine model under the same manufacturer, within a 
+
+similar range of rotor diameter and rated power. 
+
+Changes that fall under the "permissible variations" within the same Type Certificate 
+
+(e.g., hub height, wind class, etc.) will also be treated as an updation to the existing 
+
+model entry. The committee reserves the right to re-classify an application as a 
+
+variant if it determines that the changes are not substantive enough to qualify as a 
+
+new model based on the technical criteria in Section 7.1, regardless of the new Type 
+
+Certificate. 
+
+8.0 Types of applications for ALMM (Wind) 
+
+8.1 Application for New Enlistment of Wind Turbine Model and Manufacturer 
+
+ When a new wind turbine manufacturer applies for enlistment in ALMM-Wind, 
+
+the Type Certificate (TC) issued by an accredited Type Certification Body (CB) 
+
+serves as the primary basis for the new enlistment with an approved list of 
+
+associated components. The wind turbine model will be recommended for listing in 
+
+ALMM-Wind only after a successful review of the documents attached as Annexure 
+
+1 by the ALMM-Wind Committee. 
+
+The committee's deliberation will focus on a comprehensive technical and qualitative 
+
+review of the proposed wind turbine model, based on the documents submitted by 
+
+the applicant. This deliberation is structured around three key areas: 
+
+• Technology & Design Architecture: The committee will examine critical 
+
+aspects of the technology type, including the generator type, drive train 
+
+configuration, control systems, tower type, wind turbine class, and other 
+
+relevant technical parameters. 
+
+• Innovation & Documentation: The committee will evaluate any innovative 
+
+features, consider references to intellectual property or patent filings, and 
+
+9 
+ 
+
+
+
+scrutinize any deviations from the type-certified design to ensure they are 
+
+clearly explained and supported by the application. 
+
+• Manufacturing & Quality Assurance: The committee will verify the ISO 
+
+certifications for the manufacturing and assembly facilities of all major 
+
+components including the hub, nacelle, blade, tower, generator, gearbox, and 
+
+special bearings (main, pitch, and yaw bearings) as documented in the Type 
+
+Certificate and supported by the relevant ISO certificates submitted by the 
+
+applicant. 
+
+• Performance Efficiency and Safety Issues: The committee will deliberate 
+
+on the turbine’s performance, ensuring the power curve has been tested and 
+
+certified by an accredited laboratory in accordance with IEC 61400-12-1 and 
+
+that all supporting performance data aligns with regulatory expectations 
+
+including performance in representative geographical conditions. Mandatory 
+
+prototype testing within India. 
+
+The new turbine model may be considered for enlistment based on the committee’s 
+
+recommendations and a successful review of the inspection report submitted by 
+
+Technical Team, where an inspection is required. 
+
+8.2 Application for Enlistment of a New Wind Turbine Model by a Manufacturer 
+
+Already on the ALMM-Wind List 
+
+When a wind turbine manufacturer already having models enlisted in ALMM-Wind 
+
+applies for the enlistment of a new wind turbine model, the committee will deliberate 
+
+on the application based on the criteria for "New Enlistment" as stated in Section 8.1. 
+
+In addition, the ALMM-Wind Committee shall specifically evaluate the application to 
+
+distinguish between a new wind turbine model and a variant, with reference to the 
+
+definitions provided in Section 7.1 and 7.2 of this SOP. The committee will ensure 
+
+that the proposed model adheres to the following principles: 
+
+• Distinguishing a New Model from a Variant: The committee will verify that 
+
+the proposed model is not a minor configuration change. As per Section 7.1, a 
+
+new model will not be registered if it exhibits a rotor diameter variation of less 
+
+than 2% and/ or a rated power variation of less than 10% when compared to 
+
+10 
+ 
+
+
+
+an already-listed wind turbine model from the same manufacturer, within a 
+
+similar range of rotor diameter and rated power. 
+
+• Review of Design Architecture: The committee will assess if the model 
+
+incorporates a distinctly different design architecture, such as a change in 
+
+generator technology (e.g., DFIG vs. PMSG), control strategy (e.g., pitch vs. 
+
+stall), drive train configuration, or design lifetime (e.g., 20 to 25 years). This 
+
+determination must be supported by complete and independent design 
+
+documentation. 
+
+The committee will also review the "permissible variations" (e.g., changes to hub 
+
+height, wind class, tower type, etc.) as outlined in the Type Certificate to ensure they 
+
+are appropriately classified as a variant and do not meet the criteria for a new model. 
+
+8.3 Application for Updation of a Wind Turbine Model 
+
+When a manufacturer already enlisted in ALMM-Wind applies for an updation, the 
+
+revised Type Certificate (TC) for the wind turbine model, issued by an accredited 
+
+Type Certification Body (CB), serves as the basis for the application. The ALMM-
+
+Wind Committee will deliberate on the application, referring to the definitions for a 
+
+"New Model" and "Variant" as outlined in Sections 7.1 and 7.2 to ensure the 
+
+modification is appropriately classified. 
+
+The committee's deliberation will specifically focus on a comparative review of the 
+
+revised Type Certificate against the previously submitted documentation. The key 
+
+aspects to be reviewed include: 
+
+• Certification and Accreditation: Any change in the Type Certification Body 
+
+and its accreditation status. 
+
+• Component Changes: Any changes to major components or their 
+
+vendors/sources, including blades, towers, generators, gearboxes, and 
+
+special bearings (main, pitch, and yaw bearings). 
+
+• Manufacturing Facility Status: The status of the manufacturing and 
+
+assembly facilities for the hub, nacelle, and all major components as reflected 
+
+in the revised Type Certificate documentation. 
+
+11 
+ 
+
+
+
+• Performance Changes: Any changes made to the certified power curve 
+
+documentation or other performance parameters that were previously 
+
+submitted. 
+
+Based on this review, the committee will determine if the updation is compliant and 
+
+whether it meets the criteria as defined in Section 7.1/ 7.2 of this SOP. 
+
+8.4 Application for updation of revised documents including ISO certificate 
+
+(Other than type certificate documents) 
+
+This process applies when a manufacturer already enlisted in ALMM-Wind submits 
+
+revised documentation other than a Type Certificate (TC). This typically includes 
+
+updated ISO certificates or other administrative and technical documents. 
+
+The ALMM-Wind Committee will deliberate on the application with the following key 
+
+objectives: 
+
+• Comparative Review: A detailed review of the revised documentation will be 
+
+conducted and compared with the documents previously submitted to the 
+
+committee. 
+
+• ISO Certificate Verification: In the case of a revised ISO certificate, the 
+
+committee will verify its impact on the status of the manufacturing and 
+
+assembly facilities for all major components, including the hub, nacelle, 
+
+blades, towers, generators, gearboxes, and special bearings (main, pitch, and 
+
+yaw bearings), against the details in the original Type Certificate 
+
+documentation. 
+
+• Accreditation Status: The committee will deliberate on any changes to the 
+
+ISO certification body, including its accreditation status, to ensure continued 
+
+compliance with established standards. 
+
+The committee's final decision will be based on a verification that the updated 
+
+documents do not introduce any non-conformities and that the manufacturer 
+
+continues to meet all quality and procedural requirements. 
+
+12 
+ 
+
+
+
+9.0 Types of Applications for ALMM-WTC 
+
+a. New Enlistment of a Component: 
+
+This category applies when a new manufacturer applies for enlistment of a 
+
+component in the ALMM-WTC list. The Type Certificate of a wind turbine model, 
+
+issued by an accredited Type Certification Body (CB), serves as the basis for the 
+
+application. The associated components listed in the TC are reviewed for potential 
+
+enlistment in ALMM-WTC. The recommendation is subject to a successful review of 
+
+the documents (as per Annexure 2) by the ALMM-WTC Committee and successful 
+
+review of the inspection report submitted by the technical team. 
+
+b. Updation of a Component: 
+
+This applies when a manufacturer already enlisted in ALMM-WTC seeks to update a 
+
+component. The revised Type Certificate of a wind turbine model issued by an 
+
+accredited CB is the basis for the updation. The associated components mentioned 
+
+in the revised TC will be recommended for listing in ALMM-WTC subject to a 
+
+successful review of the documents (as per Annexure 2) by the ALMM-WTC 
+
+Committee and successful review of the inspection report submitted by the technical 
+
+team. 
+
+9.1 Verification of Documents and Non-Conformities 
+
+The ALMM-WTC Committee will conduct a thorough review of all submitted 
+
+documents. Any non-conformities identified during this review will be formally 
+
+communicated to the manufacturer and the technical team. The manufacturer and 
+
+technical team is responsible for closing all non-conformities and submitting a 
+
+closure report. The final closure report will be submitted to the committee for a final 
+
+review and recommendation for listing. 
+
+10.0 ALMM-WTC Inspection of a Manufacturing/Assembly Facility 
+
+The inspection of a manufacturing or assembly facility is conducted by a technical 
+
+team in accordance with the requirements of ISO/IEC 17020 and other relevant 
+
+national and international standards. This inspection is a critical regulatory step to 
+
+verify that the facility is capable of consistently producing components to certified 
+
+13 
+ 
+
+
+
+standards. The fee for the inspection of a single wind turbine component type is ₹1.5 
+
+lakhs plus taxes, excluding travel and logistics expenses. 
+
+The inspection requirements for the manufacturing and assembly facilities of major 
+
+wind turbine components, including hub and nacelle assembly, blades, towers, 
+
+generators, gearboxes, and special bearings (main, pitch, and yaw bearings), are as 
+
+follows: 
+
+• General Facility Details: The inspection will confirm the facility's legal and 
+
+operational status, including its address, valid factory license, ownership, 
+
+monthly production capacity, number of shifts, manpower strength & 
+
+Capabilities land and shop floor area, and safety practices. The specific wind 
+
+turbine models being produced and the list of in-house versus bought-out 
+
+components will also be verified. 
+
+• Production Capabilities: The inspection will assess the availability and 
+
+adequacy of manufacturing equipment, tools, jigs, fixtures, and material 
+
+handling systems. Component-specific processes such as welding, 
+
+machining, heat treatment, surface treatment, or composite layup will be 
+
+evaluated as applicable. 
+
+• Quality Control and Assurance: The facility must demonstrate the presence 
+
+of robust quality control instruments and processes. This includes verifying 
+
+procedures for dimensional inspection, non-destructive testing (NDT), material 
+
+traceability, and process control. All relevant ISO certifications and quality 
+
+protocols will be examined. 
+
+• Testing Infrastructure: The technical team will review the facility's 
+
+component-specific testing capabilities, such as static, dynamic, and 
+
+functional tests conducted in-house. Test procedures, reports, and the 
+
+calibration of all testing equipment will be examined. 
+
+• Lifting and Handling Systems: The availability and operational status of 
+
+adequate lifting equipment, including overhead cranes, mobile cranes, and 
+
+forklifts, will be verified to ensure they are appropriate for component weight 
+
+and geometry. 
+
+14 
+ 
+
+
+
+• Electrical Power and Backup: The electrical supply type (HT/LT), connected 
+
+load, and the presence of a functional backup power system will be verified 
+
+with supporting documents. 
+
+• Component Documentation and Safety: The typical weights of key 
+
+components (e.g., blade, hub, nacelle, gearbox) will be documented. The 
+
+facility's compliance with safety norms, including fire, electrical, and personnel 
+
+safety, will be ensured, and the presence of visible safety signage will be 
+
+verified. 
+
+• Fater sales service/maintenance capacities, spare parts 
+
+availability/arrangements for the operational life of the wind 
+
+turbines/components. 
+
+• Intellectual Property Rights and Licence to Usage 
+
+All inspection findings will be substantiated with photographic evidence to support 
+
+the assessments and enable consistent documentation across all applicant facilities. 
+
+11.0 Report Submission and Review 
+
+After the inspection of the manufacturing or assembly facility, the technical team 
+
+submits a comprehensive inspection report in the prescribed format to the ALMM-
+
+WTC Committee, in accordance with the requirements of ISO/IEC 17020. 
+
+The ALMM-WTC Committee will conduct a thorough review of the reports (Format 
+
+for Inspection report placed at Annexure-3) submitted by both the manufacturer and 
+
+the technical team. Based on this review, the committee will make a 
+
+recommendation for the enlistment of the applied wind turbine component type to the 
+
+MNRE for further approval. 
+
+In cases where any non-conformities are observed, the committee may recommend 
+
+seeking further clarification from the manufacturer or the technical team for 
+
+corrective action. This may include: 
+
+• An online re-inspection. 
+
+• A physical re-inspection. 
+
+• A review of revised documents. 
+
+15 
+ 
+
+
+
+If the review of the corrective actions submitted in the closure report does not 
+
+demonstrate compliance with the requirements, the ALMM-WTC Committee 
+
+reserves the right to recommend the rejection of the application. 
+
+12.0 References 
+
+• Amendment to “Procedure for inclusion/updating Wind Turbine Model in the 
+
+Revised List of Models and Manufacturers of Wind Turbines (RLMM)” dated 
+
+31.07.2025, issued by MNRE. 
+
+• “Procedure to apply for inclusion of a Wind Turbine Model in the Revised List 
+
+of Models and Manufacturers of Wind Turbines (RLMM)” issued by MNRE 
+
+vide OM No. 293/8/2017-Wind dated 01.11.2018. 
+
+• Guidelines for Development of Onshore Wind Power Projects dated 
+
+21.11.2016, issued by MNRE. 
+
+• IS/IEC or IEC 61400 Series: National/International standards for wind turbine 
+
+design and testing. 
+
+  
+
+16 
+ 
+
+
+
+Annexure-1- List of documents submitted with application for inclusion of new 
+wind turbine models and manufactures for ALMM (Wind)    
+ 
+
+ 
+S. No. Documents 
+
+ 
+1 Application in prescribed format (Appendix-I) 
+
+ 
+2 Copy of Certificate of Incorporation of the applying entity issued by 
+
+registrar of companies, Ministry of Corporate Affairs, Government of 
+
+India 
+ 
+
+3 Document authorising the signatory to sign and submit the application 
+ 
+
+4 Copy of valid Type certificate of the wind turbine model, proposed for 
+
+enlistment, issued by any internationally accredited type certification 
+
+body as per IS/IEC or IECRE type certification scheme 
+
+5 Copy of Conformity Statements  
+
+6 Copy of Final Evaluation Report  
+
+7 Copy of Type Test Report (Certified power curve)  
+
+8 Copy of valid ISO certificate for quality management system issued in  
+
+the name of applicant 
+
+9 Whether Type certificate include Hub and Nacelle  
+
+assembly/manufacturing facility in India? 
+
+10 Whether Type certificate include major components such as blade,  
+
+tower, generator, gearbox, and special bearings (Main, Pitch, and Yaw 
+
+Bearing) assembly/manufacturing facility? 
+ 
+
+11 Whether ISO certificate include Hub and Nacelle 
+
+assembly/manufacturing facility in India? 
+
+12 Whether ISO certificate include major components such as blade, tower,  
+
+generator, gearbox, and special bearings (Main, Pitch, and Yaw 
+
+Bearing) assembly/manufacturing facility? 
+
+13 Copy of accreditation certificate of Type certifying body  
+
+14 Copy of accreditation certificate of ISO certifying body  
+
+15 Affidavit in the prescribed format on non-judicial stamp paper (Rs.100)  
+
+duly signed and attested (Appendix-II) 
+
+16 Indemnity Bond in the prescribed format on non-judicial stamp paper  
+
+(Rs.100) duly signed and attested (Appendix-III) 
+
+17 All documents duly signed by authorised signatory  
+
+17 
+ 
+
+
+
+18 Check List of Documents/requirements submitted with application  
+
+(Appendix-IV) 
+
+ 
+
+18 
+ 
+
+
+
+Annexure-2 List of documents submitted with application and Declaration for 
+inclusion of wind turbine component models and manufactures for ALMM 
+(WTC)   
+  
+
+S.No. Documents 
+
+1 Application in prescribed format (Appendix-I) 
+
+2 Copy of Certificate of Incorporation of the applying entity issued by registrar 
+
+of companies, Ministry of Corporate Affairs, Government of India 
+
+3 Document authorising the signatory to sign and submit the application 
+
+4 Copy of valid ISO certificate for quality management system issued in the 
+
+name of applicant 
+
+5 Whether the type certificate which includes the major components such as 
+
+blade, tower, generator, gearbox, and special bearings (Main, Pitch, and 
+
+Yaw Bearing) assembly/manufacturing facility has already been included in 
+
+the ALMM (Wind)? 
+
+6 Whether ISO certificate includes major components such as blade, tower, 
+
+generator, gearbox, and special bearings (Main, Pitch, and Yaw Bearing) 
+
+assembly/manufacturing facility? 
+
+7 Customer Declaration for Inspection of Wind turbine major components 
+
+- General- Overview 
+
+- Management 
+
+- Test Procedures 
+
+- Equipment 
+
+- Quality management System 
+
+- Supplier details 
+
+- Materials requirements  
+
+- Staff details 
+
+- Manufacturing device 
+
+- Monitoring device 
+
+- Service and aftermarket support 
+
+8 Affidavit in the prescribed format on non-judicial stamp paper (Rs.100) duly 
+
+signed and attested (Appendix-II) 
+
+9 Indemnity Bond in the prescribed format on non-judicial stamp paper 
+
+(Rs.100) duly signed and attested (Appendix-III) 
+
+19 
+ 
+
+
+
+10 All documents duly signed by authorised signatory 
+
+11 Check List of Documents/requirements submitted with application 
+
+(Appendix-IV) 
+
+ 
+
+ 
+
+  
+
+20 
+ 
+
+
+
+Annexure-3 Format of Inspection Reports 
+
+Format for Inspection Report (Nacelle and Hub) 
+
+Sr. Inspection Points (Hub and 
+Category Remarks 
+
+No. Nacelle)  
+
+Evaluation of in-house design 
+Product Design, 
+
+and engineering capabilities, 
+1 Development &  
+
+team experience, and technical 
+Engineering 
+
+strength 
+
+Availability and competence of 
+2 Project Management dedicated project management  
+
+resources 
+
+Inspection of incoming 
+mechanical, electrical, 
+electronics, and composite  
+
+Inward & Raw 
+3 materials; verification of 
+
+Material Inspection associated documents 
+
+Generation of GRN and  
+documentation updates in ERP 
+
+Covered and organized storage 
+for incoming and prepared  
+
+Material Storage and 
+4 materials 
+
+Handling 
+Adequacy of material handling  
+equipment and logistics flow 
+
+In-house calibration of gauges, 
+5 Calibration Facility  
+
+instruments, and test equipment 
+
+Minimum one dedicated 
+assembly lines each for nacelle,  
+
+hub, and drivetrain 
+
+Adequate layout for materials, 
+logistics, assembly, and support  
+
+services 
+
+Defined movement paths and  
+gate sizes for hub and nacelle 
+
+Specialized zones for QC,  
+maintenance, sample storage 
+
+6 General Facility 
+Walkways, platforms, and 
+clearances per safety and process  
+
+requirements 
+
+Access to yard with suitable 
+turning radius for large  
+
+assemblies 
+
+Availability of EOT cranes, 
+forklifts with safe operational  
+
+height 
+
+Controlled environment for  
+
+21 
+ 
+
+
+
+Sr. Inspection Points (Hub and 
+Category Remarks 
+
+No. Nacelle)  
+
+critical assembly processes (e.g. 
+bearings) 
+
+Defined areas for packing and  
+pre-dispatch inspection 
+
+Availability of electrical 
+connections (230V / 400V),  
+power backup, and adequate 
+installed capacity 
+
+Internet and network 
+infrastructure: ≥1 GB  
+
+7 Utilities connectivity, Wi-Fi 6, LAN, 
+≥100 Mbps 
+
+UPS and generator backup for  
+critical operations 
+
+Adequate lighting levels in all  
+operational zones 
+
+Inspection per approved In-  
+process QAP 
+
+Monitoring of key process and  
+product parameters 
+
+Workforce competency, training 
+8 In-Process Inspection  
+
+records, and skill matrix 
+
+ERP-based result recording and  
+traceability 
+
+Non-conformance handling and  
+production order release process 
+
+Nacelle and hub simulation and  
+functional testing 
+
+Visual inspection, pre-dispatch  
+Final Testing and inspection per checklist 
+
+9 
+Inspection Packing, dispatch, and  
+
+preparation of history cards 
+
+Final product release and  
+document archival 
+
+Availability of test setups for  
+In-house Testing nacelle, hub, and free run tests 
+
+10 
+Capability Test panel with AC drive and  
+
+data recording 
+
+Calibration via external NABL-  
+Calibration accredited labs 
+
+11 
+Management Scheduling, SAP-based order  
+
+release, and record tracking 
+
+22 
+ 
+
+
+
+Sr. Inspection Points (Hub and 
+Category Remarks 
+
+No. Nacelle)  
+
+IMTE tagging and master list  
+management 
+
+Sufficient yard space for storage 
+12 Finished Goods Storage  
+
+of completed nacelle assemblies 
+
+Installed capacity (e.g. 500 kVA) 
+Power Supply and 
+
+13 and DG backup arrangements  
+Backup 
+
+(e.g. 350 kVA) 
+
+Service & Aftermarket Field service capabilities and 
+14  
+
+Support shop-level repair facilities 
+
+Certifications: ISO 9001, safety,  
+environment, HR compliance 
+
+Supplier management and ESG 
+(Environmental, Social,  
+
+15 Management Systems 
+Governance) systems 
+
+Customer satisfaction systems 
+and third-party audit  
+
+certifications 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+  
+
+23 
+ 
+
+
+
+Format for Inspection Report (Blade) 
+
+Sr. 
+Description Inspection Points (Rotor Blade)  Remarks 
+
+No. 
+
+Product Design, Capability, Experience, and Strength 
+1  
+
+Development & Engineering of In-house Team 
+
+Process Design, Development Capability, Experience, and Strength 
+2  
+
+& Engineering of In-house Team 
+
+Dedicated Project Management 
+3 Project Management  
+
+Team 
+
+Dimension Checks  
+
+Material Certifications Review (if 
+Incoming Material  
+
+4 applicable) 
+Inspection & Testing 
+
+Coatings and Substances  
+Verification 
+
+Designated Material Storage Area  
+with Environmental Control Facility 
+
+Raw Materials Storage and 
+5 
+
+Handling Safety Stock Management for Key 
+Materials (Glass, Carbon, Resins,  
+
+etc.) 
+
+Chemical and Mechanical Testing 
+6 Material Testing Laboratory  
+
+Capabilities 
+
+Non-Destructive Testing (e.g.,  
+Ultrasonic, Visual) 
+
+Process Qualification and Validation  
+Non-Destructive Testing & 
+
+7 
+Process Validation Personnel Qualification  
+
+3D Geometry Inspection  
+(Laser/Other Tech) 
+
+Calibration of Gauges, Instruments, 
+8 Calibration Facility  
+
+and Testing Facilities 
+
+Minimum of Two Main Mould  
+Systems 
+
+Adequate Plot Layout for Material,  
+Waste, and Logistics 
+
+Dedicated Resin Infusion and Blade  
+Movement Pathways 
+
+Special Areas for Maintenance, 
+9 General Facility  
+
+Resin Mixing, and Quality Control 
+
+Platforms, Walkways, and Sufficient  
+Turning Space for Operations 
+
+EOT Cranes in Various Facility  
+Areas 
+
+Dust Extraction Systems for Specific  
+Operations 
+
+24 
+ 
+
+
+
+Sr. 
+Description Inspection Points (Rotor Blade)  Remarks 
+
+No. 
+
+Availability of Electrical Power  
+(e.g., 230V & 400V) 
+
+Network Connectivity (Bandwidth,  
+Wi-Fi) 
+
+10 Utilities 
+Emergency Power Backup  
+(Generators, UPS) 
+
+Lighting Levels for Different  
+Facility Areas 
+
+Overload and Fatigue Testing  
+
+11 Product Testing Facility Vibration Testing and Accelerated  
+Life Testing 
+
+Designated and Controlled Coating 
+12 Coating Facility  
+
+Facility 
+
+Storage Yard for Finished Products  
+13 Finished Goods Storage (Capacity) 
+
+Preservation and Packaging Process  
+
+Aftermarket Support (Field Service, 
+14 Service Facility  
+
+Repairs, etc.) 
+
+Quality System Certification (e.g.,  
+ISO 9001) 
+
+Safety and Environmental  
+Certifications 
+
+15 Management Systems 
+Compliance with Legal, HR, and  
+Sustainability Standards 
+
+Supplier Management and Third-  
+Party Certifications 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+  
+
+25 
+ 
+
+
+
+Format for Inspection Report (Tower) 
+
+Sr. 
+Description Inspection Points (Tower) Remarks 
+
+No. 
+
+Process Design, 
+Capability and Strength of In-house 
+
+1 Development &  
+Team 
+
+Engineering 
+
+Dedicated Project Management 
+2 Project Management  
+
+Team 
+
+Dimension Verification  
+
+Material Certifications (if  
+Incoming Material applicable) 
+
+3 
+Inspection & Testing Coating Materials Review  
+
+Welding and Blasting Consumables  
+Review 
+
+Carrier Access to Areas  
+(Cranes/Forklifts) 
+
+Raw Materials Handling at 
+4 
+
+Plant Safe Handling of Steel Plates, 
+Flanges, etc. (Vacuum Jaws,  
+
+Magnetic Lifters, etc.) 
+
+Covered Storage for Key Materials  
+Raw Materials Storage at (Steel Plates, Flanges, Internals) 
+
+5 
+Plant Controlled Environment for  
+
+Welding & Coating Consumables 
+
+Material Testing Chemical & Mechanical Testing in 
+6  
+
+Laboratory Accredited Labs (e.g., NABL) 
+
+Calibration Services Tied with 
+7 Calibration Facility  
+
+Accredited Labs 
+
+Ultrasonic Testing  
+
+Visual Testing  
+
+Magnetic Particle Testing  
+Non-Destructive Testing 
+
+8 
+Facility Dye Penetrant Testing  
+
+Process and Personnel Qualification  
+
+3D Geometry & Flatness/Tiltness  
+Inspection (Laser/Other Tools) 
+
+Pre-blasted & Primer-Coated Plates  
+
+9 Pre-Blasting & Cutting CNC Plasma or Gas Cutting with  
+Groove Preparation 
+
+CNC-Programmed Rolling  
+Machines (Online Control) 
+
+Bending/Rolling Process for 
+10 
+
+Shell Forming Material Thickness and Width 
+Specifications (e.g., ≥50mm  
+
+thickness, ≥3000mm width) 
+
+26 
+ 
+
+
+
+Sr. 
+Description Inspection Points (Tower) Remarks 
+
+No. 
+
+Long Seam Fit-Up  
+(Rollers/Supports) 
+
+Flange Fit-Up (CNC-controlled  
+Stations) 
+
+Circular Seam Fit-Up (Multiple 
+11 Fabrication Operations Welding Lines with Hydraulic Fit-  
+
+Up Rollers) 
+
+Automated Door & Duct Hole  
+Cutting 
+
+Automated Door Frame Welding  
+with Full Penetration Capability 
+
+Robotic or Automated Power 
+Arc/Pulsed Arc Welding  
+
+Technologies 
+12 Welding Operations 
+
+Tack Welding (GMAW) with Full-
+Length Welds as per Approved  
+
+Procedures (WPS) 
+
+Qualified WPS through 
+Welding Procedure 
+
+13 Performance Qualification (PQR)  
+Qualification (WPS) 
+
+Witnessed by Third Party 
+
+Automated Blasting with  
+Environment & Process Controls 
+
+Automated Blast Rotation & 
+14 Blasting Facility  
+
+CNC/NC Process Control 
+
+In-Process Control for Surface  
+Profile, Finish, and Environment 
+
+Automated Painting Facility with 
+Environment Control & Valid  
+
+Certifications 
+
+15 Painting at Plant Rotational/Fixture Control with  
+CNC/NC Fixtures 
+
+Paint Mixing Process Control with  
+Automated Systems 
+
+Well-Equipped Internals 
+Manufacturing, Assembly &  
+
+Welding Facilities 
+Internals Manufacture, 
+
+16 Own Galvanizing Facility  
+Assembly & Welding 
+
+Profile Cutting (CNC-controlled 
+Gas/Plasma Cutting with  
+
+Mechanical Cleaning) 
+
+Pre-Assembly, Main Assembly, and 
+17 Product Assembly  
+
+Final Assembly 
+
+27 
+ 
+
+
+
+Sr. 
+Description Inspection Points (Tower) Remarks 
+
+No. 
+
+Separate Manufacturing Line for  
+Different Tower Components 
+
+Adequate Plant Layout for Material,  
+Waste, and Logistics 
+
+Sufficient Tower Movement  
+Pathways and Gate Dimensions 
+
+18 General Facility Availability of Bevelling and  
+Drilling Machines 
+
+Pathways for Movement to Blasting 
+& Painting with Sufficient Turning  
+
+Space 
+
+Emergency Generators & EOT  
+Cranes in Fabrication Area 
+
+Safe Placement of Sections on  
+Stands/Saddles Without Damage 
+
+19 Finished Storage Area Adequate Storage Yard for Finished  
+Towers 
+
+Packaging & Dispatching Process  
+
+Service Facility - Field Service Support (Repairs,  
+20 Aftermarket Sales & Inspections, etc.) 
+
+Service Shop Repair Facility  
+
+Quality System Certifications (e.g.,  
+ISO 9001, ISO 3834-2, EN 1090-2) 
+
+Safety and Environmental  
+Certifications 
+
+Legal, Compliance, and HR  
+Practices 
+
+21 Management Systems NABL Accreditation or Tie-up with  
+Accredited Labs 
+
+Supplier Management Systems  
+
+Environmental, Social, and  
+Governance (ESG) Practices 
+
+Customer Satisfaction & Feedback  
+Management 
+
+Third-Party Certification Systems 
+  for Design & Manufacturing  
+
+Evaluation 
+ 
+
+ 
+
+  
+
+28 
+ 
+
+
+
+Format for Inspection Report (Gearbox) 
+
+Sr. 
+Description Inspection Points (Gearbox) Remarks  
+
+No. 
+
+Product Design, 
+Capability, Experience, and 
+
+1 Development &  
+Strength of In-house Team 
+
+Engineering 
+
+Incoming Material Dimension and Material Testing 
+2  
+
+Inspection & Testing (e.g., hardness, tensile, etc.) 
+
+Gearbox Components Gear Component Production  
+
+3 (Gears & Castings) In-house Casting Component  
+Machining Facility Production 
+
+Carburizing Treatment  
+
+Nitriding Treatment  
+4 Heat Treatment 
+
+Induction Hardening  
+
+Shot Blasting  
+
+Mechanical Properties Testing 
+Material Testing 
+
+5 (e.g., tensile strength, impact  
+Laboratory 
+
+resistance, etc.) 
+
+Metallurgical Properties Testing 
+6 Metallurgical Laboratory  
+
+(e.g., microstructure, hardness) 
+
+Chemical Testing (e.g., 
+7 Chemical Laboratory  
+
+composition, impurities) 
+
+Ultrasonic Testing  
+
+Magnetic Particle Testing  
+Non-Destructive Testing 
+
+8 
+(NDT) Facility Dye Penetrant Testing  
+
+Grinding Burn Inspection  
+
+Gear Geometry and Parameter  
+In-house Gears & Casting Testing 
+
+9 Components Inspection & 
+Testing 3D Geometry Inspection of  
+
+Components 
+
+In-house Calibration Calibration of Gauges, Instruments, 
+10  
+
+Facility and Test Facilities 
+
+Pre-Assembly, Main Assembly, 
+11 Product Assembly  
+
+and Final Assembly 
+
+Product Flushing & Cleanliness Measurement (e.g., 
+12  
+
+Cleanliness particle counts, oil cleanliness) 
+
+Basic Functional Load Test (e.g.,  
+load, temperature, noise, vibration) 
+
+Overload Test (for Prototypes)  
+13 Product Testing Facility 
+
+Dynamic Test (e.g., fatigue,  
+performance) for Prototypes 
+
+Cold Chamber Test (e.g., -40°C)  
+
+29 
+ 
+
+
+
+Sr. 
+Description Inspection Points (Gearbox) Remarks  
+
+No. 
+
+for Prototypes 
+
+Corrosion Protection Levels (e.g., 
+14 In-house Painting Facility  
+
+coating thickness, adhesion tests) 
+
+Service Facility - Field Service Support (e.g., repairs,  
+15 Aftermarket Sales & inspections, upgrades) 
+
+Service Shop Repair Facility  
+
+Quality System Certification (e.g.,  
+ISO 9001, ISO 3834-2, EN 1090-2) 
+
+Safety and Environmental  
+Certifications 
+
+Legal and Compliance Systems 
+(e.g., HR practices, regulatory  
+
+adherence) 
+
+NABL Accreditation or Tie-up  
+16 Management Systems with Accredited Labs 
+
+Supplier Management Systems  
+
+Environmental, Social, and  
+Governance (ESG) Practices 
+
+Customer Satisfaction Management  
+Systems (feedback, surveys) 
+
+Third-Party Certification Systems 
+for Design and Manufacturing  
+
+Evaluation 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+  
+
+30 
+ 
+
+
+
+Format for Inspection Report (Generator) 
+
+Sr. 
+Description Inspection Points (Generator) Remarks 
+
+No. 
+
+Product Design, Capability, Experience, and 
+1  
+
+Development & Engineering Strength of In-house Team 
+
+Dedicated Project Management 
+2 Project Management  
+
+Team 
+
+Incoming Material Dimension and Material Testing 
+3  
+
+Inspection & Testing (e.g., mechanical, electrical) 
+
+Winding Facility with Specified 
+Controlled Environment (Dust-  
+
+Free, Temp Control) 
+
+Lamination Blanking and  
+Preparation 
+
+Automatic Stator and Rotor  
+Winding (In-house/Outsourced) 
+
+Welding and Core Building  
+Fixtures 
+
+Pressing Machine and Capacity  
+
+Generator Components CNC Vertical Machining Centre  
+
+4 (Copper Bar, Shaft, Shaft Balancing Machine with  
+Bearings, Laminations, etc.) Proper Safety 
+
+Coil Preparation (Looping,  
+Stretching, and Bending) 
+
+Induction Brazing and  
+Crimping/Soldering Machines 
+
+Automated Vacuum Pressure  
+Impregnation Equipment 
+
+Heating Furnace for  
+Curing/Hardening 
+
+Painting Facility with Protective  
+Coatings 
+
+High Voltage (HV) Megger Test,  
+Winding Resistance 
+
+5 Electrical Testing 
+Surge Test, No-Load Run Test,  
+Vibration and Noise Measurement 
+
+WPS/PQR (Welding Procedure 
+Specification / Procedure  
+
+6 Special Process Validation Qualification Record) Validation 
+
+Coating, Brazing, and Crimping  
+Process Validation 
+
+In-house Non-Destructive Ultrasonic Testing  
+7 
+
+Testing (NDT) Facility Magnetic Particle Testing  
+
+31 
+ 
+
+
+
+Sr. 
+Description Inspection Points (Generator) Remarks 
+
+No. 
+
+Dye Penetrant Testing  
+
+Linear & Geometrical Parameter  
+Checks 
+
+In-house Components 
+8 
+
+Inspection & Testing 3D Geometry Inspection (e.g., 
+using CMM - Coordinate  
+
+Measuring Machine) 
+
+Calibration of Gauges, 
+9 In-house Calibration Facility  
+
+Instruments, and Test Equipment 
+
+Pre-Assembly, Main Assembly, 
+10 Product Assembly  
+
+and Final Assembly 
+
+Insulation Resistance of Windings  
+
+Winding Resistance  
+Measurements 
+
+Open Circuit Voltage Ratio  
+
+Locked Rotor Test  
+
+No-Load Running Test for 2 
+Hours at Rated Voltage, Rated  
+
+Frequency, Rated Speed 
+
+No-Load Curve/Characteristics  
+for Losses 
+
+Vibration Velocity (r.m.s.) at No-
+Load, Rated Voltage, Rated  
+
+Speed 
+Product Testing Facility: 
+
+11 
+Routine/Serial Tests Sound Pressure/Power Test at No-
+
+Load, Rated Voltage, Rated  
+
+Speed 
+
+Phase Sequence & Direction of  
+Rotation 
+
+Shaft/Bearing Voltage & Current  
+Measurement 
+
+Functional Test of Auxiliary  
+Devices 
+
+High Voltage Test on Windings  
+
+Slip Ring Brush Holder Insulation  
+Resistance Measurement 
+
+Bearing Insulation Resistance  
+Measurement 
+
+Load Test for Efficiency, Power 
+Factor, Losses at Various Loads  
+
+Product Testing Facility: 
+12 (100%, 115%, 110%, 75%, 50%, 
+
+Type Test 25%) 
+
+Pull-Out/Breakdown Torque Test  
+
+32 
+ 
+
+
+
+Sr. 
+Description Inspection Points (Generator) Remarks 
+
+No. 
+
+Temperature Rise Test (Stator &  
+Rotor) 
+
+Momentary Overload Test  
+
+Over-Speed Test  
+
+No-Load Saturation Curve  
+
+Vibration Measurement at 
+Multiple Load Steps (25%, 50%,  
+
+75%, 100% Load) 
+
+Sound Power Measurement at 
+Various Load Levels (25%, 50%,  
+
+75%, 100%) 
+
+Loss Determination at Various  
+Load Points 
+
+Ground Current Measurement at  
+Full Load 
+
+Load & Temperature Rise Test at 
+85% Voltage and 100% Load  
+(Including Vibration, Shaft 
+Voltage, Ground Current) 
+
+Temperature Rise at Generator 
+Operation (Worst Case  
+
+Conditions) 
+
+Temperature Rise at Generator 
+Rated Conditions and Generator  
+
+Efficiency (Inverter Operation) 
+
+Load Point Measurement & 
+Ground Current at Generator  
+
+Operation 
+
+Shaft/Bearing Voltage & Current 
+Product Testing Facility: Measurement at Generator  
+
+13 Test on First Prototype Operation at Rated Load 
+Generator 
+
+Short-Circuit Testing  
+
+Vibration Measurement at Every 
+Load Point (at least 6 Measuring  
+
+Positions, 4 Load Steps) 
+
+Sound Power Measurement for 
+Generator Operation (25%, 50%,  
+
+75%, 100% Load) 
+
+Moment of Inertia Test  
+
+IP (Ingress Protection) Test (First  
+and Second Numeral) 
+
+14 In-house Painting Facility Corrosion Protection Levels  
+
+33 
+ 
+
+
+
+Sr. 
+Description Inspection Points (Generator) Remarks 
+
+No. 
+
+(Coating Thickness and 
+Adhesion) 
+
+Field Service Support (Repairs,  
+Service Facility - 
+
+15 Inspections, Upgrades) 
+Aftermarket Sales & Service 
+
+Shop Repair Facility  
+
+Quality System Certification (e.g., 
+ISO 9001, ISO 3834-2, EN 1090-  
+
+2) 
+
+Safety and Environmental  
+Certifications 
+
+Legal and Compliance Systems 
+(e.g., HR practices, Regulatory  
+
+Adherence) 
+
+NABL Accreditation or Tie-up  
+16 Management Systems with Accredited Labs 
+
+Supplier Management Systems  
+
+Environmental, Social, and  
+Governance (ESG) Practices 
+
+Customer Satisfaction 
+Management Systems (Feedback,  
+
+Surveys) 
+
+Third-Party Certification Systems 
+for Design and Manufacturing  
+
+Evaluation 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+  
+
+34 
+ 
+
+
+
+Format for Inspection Report (Yaw Bearing) 
+
+Sr. 
+Description Inspection Points (Yaw Bearing) Remarks 
+
+No. 
+
+Product Design, Capability and Strength of In-house  
+1 Development & Team 
+
+Engineering Design Calculations & Simulations  
+
+Dimension Inspection  
+
+Material Testing (e.g., hardness,  
+Incoming Material mechanical properties) 
+
+2 
+Inspection & Testing Material Traceability  
+
+Inspection Infrastructure and Testing  
+Capabilities 
+
+Machining Capability (e.g., CNC 
+Vertical/Horizontal Turret, CNC Drilling,  
+
+Gear Rim Machining 
+3 Gear Cutting) 
+
+Facility 
+Material Handling Capabilities  
+
+Availability of Tooling & Fixtures  
+
+Process Qualification/Validation (e.g.,  
+CQI-9) 
+
+4 Heat Treatment Heat Treatment Process: HH+QT, CNC  
+Induction Hardening 
+
+Stress Relieving Process  
+
+Laboratory Accreditation like ISO/IEC 17025 or 
+5  
+
+Accreditation Equivalent 
+
+Mechanical Properties Testing (e.g.,  
+Material Testing 
+
+6 tensile strength, elongation) 
+Laboratory 
+
+Hardenability Testing  
+
+Metallurgical Metallurgical Properties Testing (e.g., 
+7  
+
+Laboratory microstructure, composition) 
+
+Chemical Composition and Analysis 
+8 Chemical Laboratory  
+
+(e.g., for alloys and coating materials) 
+
+Personal Qualification of Inspectors  
+
+Ultrasonic Testing  
+
+In-house Non- Magnetic Particle Testing  
+9 Destructive Testing 
+
+Facility Visual Testing  
+
+Case Depth & Hardness Verification  
+
+Dye Penetrant Testing  
+
+Gear Geometry & Parameter Testing  
+(e.g., pitch, teeth profile, backlash) 
+
+In-house Inspection & 
+10 Linear, Circular, and Geometrical 
+
+Testing  
+Dimension Inspections 
+
+Components 3D Geometry Inspection  
+
+35 
+ 
+
+
+
+Sr. 
+Description Inspection Points (Yaw Bearing) Remarks 
+
+No. 
+
+(e.g., using CMM - Coordinate 
+Measuring Machine) 
+
+Calibration of Gauges, Instruments, and 
+11 Calibration Facility  
+
+Test Equipment 
+
+Auxiliary Test Dimension Verification 
+12 Product Testing Facility  
+
+Facility 
+
+Process Qualification/Validation  
+
+Shot / Grit Blasting for Surface  
+Preparation 
+
+Thermal Zinc Spray Coating Process  
+
+In-house Coating 
+13 Coating Process (e.g., Paint, Anti-  
+
+Facility corrosion Coating) 
+
+Personal Qualification of Coating  
+Operators 
+
+Corrosion Protection Levels (e.g., coating  
+thickness, adhesion) 
+
+Product Marking and Traceability  
+through Raw Materials 
+
+14 Marking and Packaging 
+Preservation and Packaging (e.g., for  
+storage and shipping) 
+
+Service Facility - Field Service Support (Repairs,  
+15 Aftermarket Sales & Inspections, Upgrades) 
+
+Service Shop Repair Facility  
+
+Quality System Certification (e.g., ISO  
+9001, ISO 3834-2, etc.) 
+
+Safety and Environmental Certifications  
+
+Legal and Compliance Systems (e.g., HR  
+practices, Regulatory Adherence) 
+
+Supplier Management Systems  
+
+16 Management Systems Environmental, Social, and Governance  
+(ESG) Practices 
+
+Wind Turbine Generator (WTG)  
+Certification (e.g., IS/IEC 61400-22) 
+
+Customer Satisfaction Management  
+Systems (Feedback, Surveys) 
+
+Third-Party Certification Systems for  
+Design, Manufacturing Evaluation 
+
+ 
+
+  
+
+36 
+ 
+
+
+
+Format for Inspection Report (Pitch Bearing) 
+
+Sr. 
+Description Inspection Points (Pitch bearing) Rem arks 
+
+No. 
+
+Product Design, Capability and strength of in-house 
+1 Development & design team, design calculations, and  
+
+Engineering simulations 
+
+Dimensional inspection, material testing, 
+Incoming Material 
+
+2 material traceability, inspection  
+Inspection & Testing 
+
+infrastructure, and testing capabilities 
+
+Incoming Material 
+Verification of technical certificates (TC), 
+
+Inspection 
+3 in-house verification facilities for  
+
+(Lubricants, Coatings, 
+materials 
+
+and Chemicals) 
+
+Machining capabilities (e.g., CNC 
+Component Machining vertical/horizontal machines, gear cutting, 
+
+4  
+Facility turning), material handling, tooling & 
+
+fixture availability 
+
+Seal Inspection and Seal inspection, testing, vulcanization 
+5  
+
+Vulcanizing Facility processes, exchange procedures 
+
+Process qualification/validation (CQI-9), 
+6 Heat Treatment CNC induction hardening machine, stress  
+
+relieving 
+
+Laboratory Accreditation such as ISO/IEC 17025 or 
+7  
+
+Accreditation equivalent 
+
+Material Testing Mechanical properties testing (tensile, 
+8  
+
+Laboratory impact, hardness, etc.) 
+
+Metallurgical Metallurgical properties testing (grain 
+9  
+
+Laboratory structure, phase analysis, etc.) 
+
+10 Chemical Laboratory Chemical composition testing  
+
+Component failure testing (e.g., seal joint 
+11 Destructive Testing  
+
+testing) 
+
+Personnel qualification, ultrasonic testing, 
+Non-destructive magnetic particle testing, visual 
+
+12  
+Testing (NDT) inspection, case depth and hardness 
+
+verification, dye penetrant testing 
+
+Gear geometry testing, dimensional 
+Component Inspection 
+
+13 inspections (linear, circular, geometric),  
+& Testing 
+
+3D geometry inspection 
+
+Grease filling and weighing, greasing 
+process, operating temperature range, 
+
+14 Lubrication  
+greasing points identification, flushing 
+procedure 
+
+Calibration of gauges, instruments, and 
+15 Calibration Facility  
+
+test facilities 
+
+16 Product Assembly Pre-assembly, main assembly, and final  
+
+37 
+ 
+
+
+
+Sr. 
+Description Inspection Points (Pitch bearing) Rem arks 
+
+No. 
+
+assembly processes 
+
+17 Torque Testing Running and starting torque tests  
+
+Certification of the product, basic 
+Product Testing functional testing, overload testing, FE 
+
+18  
+Facility analysis (static, fatigue, dynamic load 
+
+testing), prototype tests 
+
+Process qualification/validation, shot/ grit 
+19 Coating Facility blasting, thermal zinc spray, corrosion  
+
+protection levels, personal qualifications 
+
+Marking and Marking, traceability through raw 
+20  
+
+Packaging materials, preservation, and packaging 
+
+Aftermarket Sales & Field service support, shop repair 
+21  
+
+Service facilities 
+
+Quality certification (ISO 9001, etc.), 
+safety and environmental certifications, 
+
+22 Management Systems legal compliance systems, supplier  
+
+management systems, sustainability, 
+customer satisfaction management 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+  
+
+38 
+ 
+
+
+
+Format for Inspection Report (Main Bearing) 
+
+Sr. 
+Description Inspection Points (Main Bearing)  Remarks  
+
+No. 
+
+Product Design, 
+Capability and strength of in-house design 
+
+1 Development &  
+team, design calculations, and simulations 
+
+Engineering 
+
+Incoming Material Dimensional inspection, material testing, 
+2 Inspection & material traceability, inspection  
+
+Testing infrastructure, testing capabilities 
+
+Main Bearing Machining capabilities (turning, honing, 
+3 Components (Rings) grinding), material handling, tooling &  
+
+Machining Facility fixture availability 
+
+Process qualification/validation (CQI-9), 
+carburizing treatment, quenching & 
+
+4 Heat Treatment  
+tempering, induction hardening (if 
+applicable) 
+
+Laboratory Any relevant accreditation like ISO/IEC 
+5  
+
+Accreditation 17025 or similar 
+
+Material Testing Mechanical properties testing (tensile, 
+6  
+
+Laboratory impact, hardness, etc.) 
+
+Metallurgical Metallurgical properties testing (grain 
+7  
+
+Laboratory structure, phase analysis, etc.) 
+
+Chemical 
+8 Chemical composition testing  
+
+Laboratory 
+
+Personnel qualification, ultrasonic testing, 
+Non-destructive magnetic particle testing, visual 
+
+9  
+Testing (NDT) inspection, case depth and hardness 
+
+verification, dye penetrant testing 
+
+In-house Inspection 
+of Main Rings, Linear & geometric parameter inspection, 
+
+10  
+Cages, Rollers & 3D geometry inspection (e.g., CMM) 
+Guide Rings 
+
+Calibration of gauges, instruments, and 
+11 Calibration Facility  
+
+test facilities 
+
+Pre-assembly, main assembly, and final 
+12 Product Assembly  
+
+assembly processes 
+
+Cleanliness measurement facilities 
+13 Product Cleanliness  
+
+(cleanliness standards, particle count) 
+
+Product certification, basic functional 
+Product Testing testing, overload testing, FE analysis 
+
+14  
+Facility (static & fatigue load testing), dynamic 
+
+testing for prototypes 
+
+Corrosion Oil bath dipping or other corrosion 
+15  
+
+Protection protection treatments 
+
+16 Marking and Marking, traceability through raw  
+
+39 
+ 
+
+
+
+Sr. 
+Description Inspection Points (Main Bearing)  Remarks  
+
+No. 
+
+Packaging m aterials, preservation, and packaging 
+
+Service Facility – 
+Field service support, shop repair 
+
+17 Aftermarket Sales &  
+facilities 
+
+Service 
+
+Quality system certification (e.g., ISO 
+9001), safety and environmental 
+certifications, legal compliance systems, 
+
+Management 
+18 supplier management, sustainability,  
+
+Systems 
+customer satisfaction management, third-
+party certifications (design, 
+manufacturing evaluation) 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+  
+
+40 
+ 
+
+
+
+Appendix-I 
+Application Format to apply for inclusion of a Wind Turbine Model in the Approved 
+List of Models and Manufacturers of Wind Turbines (ALMM-Wind) or Wind Turbine 
+Component in the Approved List of Models and Manufacturers of Wind Turbines 
+
+Components (ALMM-WTC) 
+
+(To be filled separately for each wind turbine model) 
+
+(Tick the relevant box wherever applicable) 
+
+1. Details of Wind Turbine/Component Manufacturer and Model 
+
+a) Name of Indian Company (Attach a   
+copy of certificate of Incorporation 
+issued by Registrar of Companies) 
+ 
+Attachment numberˍˍˍˍˍˍˍˍˍˍˍˍˍˍˍ 
+
+b) Registered office Address   
+
+Phone: Fax: 
+
+c) Communication Address    
+
+Phone: Fax: 
+
+d) Address to be mentioned in the list, if  Registered Office Address (or)   
+enlisted. 
+
+Communication Address  
+
+e) Does company's  Yes   No   
+objectives include wind  
+business 
+
+f) Wind Turbine Model/Component Model 
+Applied for   
+
+g) Wind Turbine Details Rotor Diameter in m 
+
+Hub Height in m 
+
+Tower Type 
+
+h) Authorized signatory  Name   
+details  
+
+Designation   
+(Attach a copy of the Board 
+resolution / Power of Attorney/ Phone   
+Authorization letter issued by the Mobile   
+Chairman/ Managing Director) 
+ Fax   
+
+   
+Attachment numberˍˍˍˍˍˍˍˍˍˍˍˍˍˍˍ 
+
+E-mail 
+
+ 
+
+  
+
+41 
+ 
+
+
+
+2. Collaboration / Design Ownership details 
+
+a) Model   
+
+b) Whether Collaboration available for this  Yes     No     
+wind turbine model/Component 
+
+c) Name of Collaborator and Country Name   
+
+Country   
+
+d) Indian Territory Jurisdiction of  Yes  No  
+Collaboration and period of  
+Collaboration  Period From To 
+
+      
+
+e) Ownership of design rights of the wind  Yes  No  
+turbine model/component available with  
+the Indian  
+Company  
+
+3. Type Certification Details    
+
+a) Rated Capacity of the wind turbine (225  ------------------------ kW 
+kW and above) /Component 
+
+b) Model   
+
+c) Type Certificate Number    
+(Pl Attach a copy of a  
+valid Type Certificate  
+as per the standard in  
+vogue) 
+ 
+Attachment numberˍˍˍˍˍˍˍˍˍˍˍˍˍˍˍ 
+
+d) Date of Issue DD  MM  YYYY 
+
+e) Valid Until DD  MM  YYYY 
+
+f) Type Certification Scheme IS/IEC  IECRE OD 501 
+
+g)  Type Certificate   
+T YPE  P ROVISIONAL   
+
+ 
+
+  
+
+42 
+ 
+
+
+
+h) Documents (Conformity    
+Statement/Statement of Compliance,  
+Final Evaluation Report and Certified  
+Power Curve)  
+(Pl Attach documents mentioned 
+in the Type Certificate)  
+Attachment numberˍˍˍˍˍˍˍˍˍˍˍˍˍˍˍ 
+
+i) Name of Certification Body NIWE TUV NORD  
+
+DNV  DEWI -OCC 
+
+TUV SUD TUV RHEINLAND  
+
+WIND GUARD  ANY OTHER  
+P l Specifyˍˍˍˍˍˍˍˍˍˍˍˍˍˍˍ 
+
+INTERTEK 
+
+3.1.  For Certification Bodies   
+
+a) Name of the Accreditation Body   
+
+b) Accreditation valid up to DD  MM YYYY  
+(PI Attach a copy of valid  
+Accreditation Certificate)  
+Attachment numberˍˍˍˍˍˍˍˍˍˍˍˍˍˍˍ 
+
+c) Contact Person of Certification Body   
+for authentication of Type Certificate 
+and other related documents 
+
+d) Contact details including E-mail of    
+Contact Person for authentication of 
+Type Certificate and other related 
+documents 
+
+4. Manufacturing Facility Details   
+
+a) Model   
+
+b) Manufacturing facility   
+
+c) Location details of the Hub and   
+Nacelle assembly/manufacturing 
+facility in India for the above said 
+wind turbine model, included in the 
+Type Certificate. 
+
+ 
+Location details of the major 
+components 
+assembly/manufacturing facility for 
+the above said wind turbine model. 
+
+d) ISO Certificate for the   
+assembly/manufacturing  
+facility 
+
+43 
+ 
+
+
+
+e) Name of the ISO Certification Body   
+
+f) ISO Certificate as per standard  2015 
+
+ 
+
+g) Validity of the ISO certificate  DD  MM  YYYY 
+(Attach a copy of valid ISO 
+certificate) 
+ 
+Attachment numberˍˍˍˍˍˍˍˍˍˍˍˍˍˍˍ 
+
+h) Name of the Accreditation Body   
+
+i) Accreditation valid upto DD  MM  YYYY  
+(Attach a copy of valid 
+Accreditation 
+certificate) 
+ 
+Attachment numberˍˍˍˍˍˍˍˍˍˍˍˍˍˍˍ 
+
+j) Contact Person of Certification Body   
+for authentication of ISO Certificate 
+
+k) Contact details including E-mail of    
+Contact Person for authentication of 
+ISO Certificate  
+
+5. Affidavit and Indemnity   
+
+a) Model   
+
+b) Yes  No 
+Affidavit Provided  
+(Pl Attach the Affidavit)  
+ 
+Attachment numberˍˍˍˍˍˍˍˍˍˍˍˍˍˍˍ 
+
+c) Indemnity bond Provided  Yes  No  
+(Pl Attach the Indemnity Bond) 
+ 
+Attachment numberˍˍˍˍˍˍˍˍˍˍˍˍˍˍˍ 
+
+ 
+
+Declaration 
+
+I do hereby declare that all information and documents are provided in complete 
+manner. I confirm that all the information provided in the 'Application Form' and in the other 
+documents is true, complete and correct. I agree that in the event of any particular 
+information given being found false or incorrect or any discrepancy at any point of time, our 
+application is liable to be rejected or cancelled or liable to be terminated and the wind turbine 
+model shall be removed from the List, if enlisted, without any prior notice by MNRE. I 
+unconditionally agree to comply with all the requirements, terms and conditions stipulated by 
+MNRE. 
+
+Authorised Signatory  
+
+44 
+ 
+
+
+
+Appendix-II 
+(TO BE PRINTED IN Rs.100/- STAMP PAPER (Non-Judicial)) 
+
+and to be NOTARIZED 
+
+AFFIDAVIT SUBMITTED ON BEHALF............................ (COMPANY) 
+
+I ....................…Son/Daughter/Wife of ......................... aged about ....................... years, 
+having my office at ............................................. (Address), do hereby solemnly affirm and 
+sincerely state as follows: 
+
+1. I am the authorized by the ....................  (Designation)of the .................... (company). I 
+have been .................... (company) vide Board Resolution / Power of Attorney/ 
+Authorization Letter dated .................... to sign this affidavit on behalf of the company. 
+
+2. I state that .................... (company) has submitted an Application Form dated 
+.................... (dd/mm/yyyy) for ........................ in the inclusion of its Wind Turbine 
+Model/Component .................... in the ALMM (Wind)/ ALMM(WTC). This affidavit is 
+sworn on behalf of the .................. (company) to confirm and verify the true, complete 
+and correctness of the information and documents provided therein. I am competent to 
+swear this affidavit on behalf of the ....................  (company). 
+
+3. I state that the manufacturer details including the name of the company, incorporation, 
+registered office and communication address provided in the Application Form are true 
+and correct. 
+
+4. In case of Joint Venture Company  
+I state that the .................... (company) is a Joint Venture Company between 
+.................... and.................... The share holding pattern in the Joint Venture is as 
+follows…(if applicable) 
+
+5. I state that .................... (company) has entered into a Collaboration Agreement namely " 
+"................... (Specific name of the Agreement) signed on with ..................(company) for 
+the .................. Wind Turbine Model/Component being applied for ALMM (Wind)/ 
+ALMM(WTC). The above Collaboration Agreement is valid for the period of ................. 
+years from .................. (dd/mm/yyyy) till .................. (dd/mm/yyyy) The Collaboration 
+Agreement is valid as on date and all obligations contained therein are fulfilled. Indian 
+Territory is covered under the Collaboration Agreement. 
+
+or 
+I state that the Design Ownership Right of the Wind Turbine Model/Component 
+.................. being applied for ALMM (Wind)/ ALMM(WTC) is owned by the .................. 
+(company). There are no patent related issues pending for the Wind Turbine 
+Model/Component being applied for ALMM (Wind)/ ALMM(WTC) till date either against 
+.................. (company) or its Collaborator. 
+
+6. I state that there are no insolvency proceedings either initiated or pending against 
+.................... (company) or its Collaborator. 
+
+7. I state that .................. (company) undertakes and has made provisions in the 
+Collaboration Agreement for retaining all the required documentation, tools, equipments 
+and other necessary infrastructure required to carry out the Operation and Maintenance 
+of the installed wind turbines/components in case of termination of the Collaboration 
+Agreement. 
+
+8. I state that .................. (company) is committed to provide Operation and Maintenance 
+service/support for carrying out Operation and Maintenance of the all the wind 
+turbines/components (of the wind turbine model/component applied for enlistment in 
+
+45 
+ 
+
+
+
+ALMM (Wind)/ ALMM(WTC)) to be installed after enlistment of the Wind Turbine 
+Model/Component in the ALMM (Wind)/ ALMM(WTC) for a minimum period of 20 years 
+from the date of commissioning of the wind turbines. 
+
+9. I state that .................. (company) undertakes to immediately update any change / 
+modification in the details set out in the Application Form submitted for ALMM (Wind)/ 
+ALMM(WTC) as and when the same may occur for review, approval and updated listing. 
+
+10. I state that .................. (company) has no objections to MNRE uploading the submitted 
+documents Certificate of Incorporation, Type Certificate (without enclosures) and ISO 
+Certificate in the RLMM on its website. 
+
+11. I state that .................. (company) undertakes that 
+(i) The wind turbine data centre and/or server shall be in India and all data pertaining to 
+wind turbine shall be stored and maintained within India. 
+(ii) No real-time operational data shall be transferred outside India. Operational control of 
+wind turbine shall be conducted exclusively from a facility located within India. 
+(iii) The R&D Centre of Wind Turbine is in India. 
+ 
+
+12. I do hereby declare that all information and documents are provided in complete manner. 
+I confirm that all the information provided in the "Application Form" and in the other 
+documents are true, complete and correct. I agree that in the event of any particular 
+information given being found false or incorrect or any discrepancy at any point of time, 
+our application is liable to be rejected or cancelled or liable to be terminated and the 
+Wind Turbine Model/Component shall be removed from the List, if enlisted, without any 
+prior notice by MNRE, Government of India. (Company) .................. unconditionally 
+agree to comply with all the requirements, terms and conditions stipulated by MNRE, 
+Government of India. (Company) .................. undertakes to indemnify MNRE, 
+Government of India and to execute an indemnity bond to that effect against any loss or 
+damages for reasons set forth here above from any parties. 
+
+DEPONENT 
+
+VERIFICATION: 
+
+Verified at .................., this the ..................day of .................. 20…. That the contents in the 
+above affidavit is true and correct to the best of knowledge and belief. No part of this affidavit 
+is wrong and nothing material has been concealed therefrom. 
+
+DEPONENT 
+
+Solemnly Affirmed at .................. 
+
+On this .................. day of......  20…. 
+
+And signed his/her name in my presence   Deponent signed before me 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+46 
+ 
+
+
+
+Appendix -III 
+{TO BE PRINTED IN Rs.100/- STAMP PAPER {Non-Judicial)) 
+
+and to be NOTARIZED 
+
+DEED OF INDEMNITY 
+
+THIS DEED OF INDEMNITY executed at .................. on this -----------------  day of---------------
+--------, Two Thousand and on this -----------------  by M/s.-----------------------, a company 
+registered under the Indian Companies Act, having its Registered office at --------------------, 
+India represented herein by its Authorised Signatory --------------------------(Name) the 
+..................... (Designation), hereinafter called the "MANUFACTURER" (the term 
+"MANUFACTURER" shall wherever the context so permits includes its representatives, 
+executors, assigns, successors and successors in interest)  
+
+WHEREAS the MANUFACTURER has requested Ministry of New and Renewable Energy 
+(MNRE), Government of India having its office at Atal Akshaya Urja Bhawan, Opposite CGO 
+Complex, Lodhi Road, New Delhi –110 003, (herein after referred to as MNRE) for inclusion 
+of M/s.------------------ ------ along with ----------------- wind turbine model/component, in the 
+Approved  List of Models and Manufacturers of Wind Turbines (ALMM-Wind) or Wind 
+Turbine Component in the Approved  List of Models and Manufacturers of Wind Turbines 
+Components (ALMM-WTC)and has submitted an application dated ----------- (dd/mm/yyyy) 
+along with required documents to that effect (hereinafter referred to as the "Application") with 
+MNRE. In this regard, the MANUFACTURER is executing a Deed of Indemnity, which forms 
+part and parcel for the Application dated -----------(dd/mm/yyyy), indemnifying the MNRE 
+against any loss, damages, failures, performance issues, breakdowns, etc., that they may 
+suffer or incur and in order to safeguard the interests of MNRE. 
+
+NOW THIS DEED OF INDEMNITY WITNESSETH 
+
+1. That in pursuance of the documentation submitted by the MANUFACTURER for 
+inclusion of-----------------------( company) along with ----------------------wind turbine 
+model in the Revised List of Models and Manufacturers of Wind Turbines (RLMM) 
+issued by the MNRE, the MANUFACTURER shall indemnify and keep indemnified 
+MNRE against any loss, damages, failures, performance issues, breakdowns, etc., 
+that may arise on account of such inclusion of the said wind turbine manufacturer 
+and 
+model in the Revised List of Models and Manufacturers of Wind Turbines (RLMM) 
+issued by MNRE, based on the approval of the MNRE. 
+
+2. The MANUFACTURER shall indemnify MNRE against any loss, damages, failures, 
+performance issues, breakdowns, etc., on account. of any insurance claim. 
+
+3. The MANUFACTURER shall indemnify MNRE against any loss, damage that may 
+arise on account of disputes raised by any third party relating to design rights, 
+intellectual property rights, and all other similar claims as MNRE is in no way 
+connected with it 
+
+4. The MANUFACTURER shall indemnify MNRE against any consequential loss, 
+damages on account of inclusion of the said wind turbine manufacturer and model in 
+the Revised List of Models and Manufacturers of Wind Turbines (RLMM) and any 
+other issues in connection with the MANUFACTURER and wind turbine model. 
+
+5. The MANUFACTURER shall indemnify MNRE against any documentation loss, 
+damages if arises. 
+
+47 
+ 
+
+
+
+6. The MANUFACTURER shall indemnify MNRE against any loss, damages, failures, 
+performance issues, breakdowns etc., that may arise on account of providing 
+incorrect/false information and/or documentation. 
+
+7. The MANUFACTURER shall indemnify MNRE against any loss, damages, failures, 
+performance issues, breakdowns etc., that may arise on account of any legal dispute 
+arising between MNRE and MANUFACTURER or MNRE and any Third Parties. 
+
+8. The MANUFACTURER shall indemnify MNRE against any loss, damages, failures, 
+performance issues, breakdowns, etc., due to any issues related to design, 
+manufacture/ assembly, installation, grid synchronization / commissioning and 
+operation and maintenance of the wind turbines. 
+
+9. The MANUFACTURER shall indemnify MNRE against any loss, damages, failures, 
+performance issues, breakdowns, etc., or any issues at site(s) including non- 
+compliance of IS 875 (Part 3). 
+
+10. The MANUFACTURER shall indemnify and keep indemnified MNRE against any 
+consequential loss, damages and failures arising out or in connection with the review/ 
+verification of documentation and information 
+
+11. The MANUFACTURER shall indemnify and keep indemnified MNRE against any 
+loss, damages, failures, claims etc., due to changes / modifications in the Type 
+Certification documents and other documents. 
+
+12. The· MANUFACTURER shall indemnify MNRE against any loss, damages, failures, 
+performance issues, breakdowns, etc., or any issues at site(s) that may arise on 
+account of any reasons apart from the above mentioned. 
+
+13. The MANUFACTURER unconditionally and irrevocably agree and undertake to 
+indemnify and keep indemnified, save, defend and hold harmless MNRE in respect of 
+any actions, claims, suits, demands, costs, damages, expense, failures in wind 
+turbine / wind farms, causes of any actions for illness, injuries, death or any 
+consequential losses that may arise in the event of such inclusion of ----------------------
+--(company) along with ------------------ wind turbine model in the Revised List of 
+Models and Manufacturers of Wind Turbines (RLMM). 
+
+14. The MANUFACTURER shall indemnify and keep indemnified MNRE that in the event 
+of any loss, liability that they may suffer or any claim that may be made against 
+MNRE would be made good by the MANUFACTURER for the loss, costs, charges, 
+expenses, claims whatsoever made including any claim that may be made under any 
+act will be fully taken care of and paid only by the MANUFACTURER and no such 
+claim made in whatsoever manner, will be fastened on MNRE. 
+
+IN WITNESS WHEREOF, the party hereto has executed this Deed of Indemnity on the date, 
+month and year first above written. 
+
+Signature of Authorised Signatory  
+
+   Name & Designation  
+
+WITNESSES:  
+
+1. .................. 
+
+2. .................. 
+
+  
+
+48 
+ 
+
+
+
+Appendix-IV 
+Check List of Documents/requirements submitted with application 
+
+for inclusion of .................. wind turbine model/Component of .................. (Company) 
+
+S. Document Status 
+No.  
+1. Application in prescribed format Yes/No 
+2. Copy of Certificate of Incorporation of the applying  Yes/No 
+
+entity issued by Registrar of Companies, Ministry of  
+Corporate Affairs, Government of lndia. 
+
+3. Document authorising the signatory to sign and Yes/No 
+submit the application 
+
+4. Copy of valid Type Certificate of the wind turbine  Yes/No 
+model/component, proposed for enlistment, issued 
+by any internationally accredited type certification 
+body as per IS/IEC /IECRE OD 501 type certification 
+scheme 
+
+5. Copy of Conformity Statement/Statement of  Yes/No 
+Compliance 
+
+6. Copy of Final Evaluation Report Yes/No 
+7. Copy of Certified Power Curve Yes/No 
+8. Copy of valid ISO Certificate for quality management  Yes/No 
+
+system issued in the name of Applicant. 
+
+9. Whether Type Certificate include Hub and Nacelle  Yes/No 
+assembly/manufacturing facility in India? 
+
+10. Whether Type Certificate documentation include Yes/No 
+major components assembly/manufacturing facility? 
+
+11. Whether ISO Certificate include Hub and Nacelle  Yes/No 
+assembly/manufacturing facility in India? 
+
+12. Whether ISO Certificate include major component   Yes/No 
+assembly/manufacturing facility? 
+
+13. Copy of Accreditation certificate of Type certifying  Yes/No 
+body 
+
+14. Copy of Accreditation certificate of ISO certifying  Yes/No 
+body 
+
+15. Affidavit in the prescribed format on non-  Yes/No 
+judicial stamp paper (Rs.100) duly signed and 
+attested 
+
+16. Indemnity Bond in the prescribed format on non-  Yes/No 
+judicial stamp paper (Rs. 100) duly signed and 
+attested 
+
+17. All documents duly signed by authorised signatory Yes/No 
+ 
+
+ 
+
+49
